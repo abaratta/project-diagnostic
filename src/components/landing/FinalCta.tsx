@@ -58,7 +58,7 @@ export function FinalCta() {
       </div>
 
       <div className="cin-band grain" data-cta-band>
-        <Image data-cta-photo src="/media/monday-desk.jpg" alt="" fill sizes="100vw" className="cin-band__img" />
+        <Image data-cta-photo src="/media/monday-desk.jpg" alt="A laptop, coffee and notebook on a desk by a sunlit window" fill sizes="100vw" className="cin-band__img" />
         <div className="cin-band__scrim" />
         <div className="cin-band__copy">
           <p className="text-eyebrow cin-band__eyebrow">Before the next lead arrives</p>
